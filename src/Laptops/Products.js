@@ -4,7 +4,7 @@ let Laptops = [
      model: "Macbook M4 pro",
      color: "",
      
-     img: 'https://github.com/Shohruxbek007/website/blob/main/public/air.jpeg',
+     img: '',
      price: '1599'
     },
     {
